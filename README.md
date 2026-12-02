@@ -1,22 +1,21 @@
-﻿# Module Académique : Administration et Sécurisation des Infrastructures Systèmes Windows Server
+# Administrer et sécuriser les infrastructures systèmes
 
-## Vue d'ensemble
-Ressource de travail sur l'administration, le durcissement et la securisation des infrastructures systemes.
+Module du titre AIS sur l'administration et la sécurisation d'un domaine Windows Server.
 
-## Positionnement
-- Categorie : Repository technique
-- Role : ressource publiee dans l'ecosysteme Github-Nouveau-Modele, avec une structure HTML harmonisee.
-- Publication cible : [https://sugira-yannick.github.io/Administrer-et-securiser-les-infrastructures-systemes](https://sugira-yannick.github.io/Administrer-et-securiser-les-infrastructures-systemes)
+**Lire le cours :** https://sugira-yannick.github.io/Administrer-et-securiser-les-infrastructures-systemes/
 
-## Contenu
-- Structure : 1 fichier(s) HTML au niveau du repository.
-- Point d'entree principal : index.html quand il est present.
-- Objectif : proposer un contenu lisible, utile et professionnel pour la pedagogie, la reference technique et la valorisation du parcours.
+## Au programme
 
-## Utilisation
-1. Ouvrir la version publiee via GitHub Pages.
-2. Parcourir les sections HTML selon le besoin : apprentissage, revision, demonstration ou consultation rapide.
-3. Revenir au portail principal pour naviguer vers les autres repositories.
+- Composants critiques d'un domaine et effets de cascade en cas de panne
+- Authentification Kerberos et réplication Active Directory
+- Services DNS et DHCP
+- Stratégies de groupe
+- Checklist avant toute opération sensible en production
 
-## Intention
-Ce repository fait partie d'un ensemble plus large consacre a l'administration systeme et reseau, a la securite, au cloud hybride et aux pratiques DevOps. Le but est de construire une presence web claire, coherente et credible pour des usages pedagogiques, techniques et recrutement.
+## Organisation
+
+Chaque module suit le même fil : une analogie pour poser le modèle mental, l'architecture, les mécanismes internes pas à pas, les protocoles et outils, les erreurs de raisonnement courantes, la façon d'aborder un incident, puis une synthèse à retenir et des pistes pour aller plus loin.
+
+## Licence
+
+Contenu sous licence [CC BY-NC-SA 4.0](LICENSE) : réutilisation libre en citant la source, sans usage commercial, et partage dans les mêmes conditions.
